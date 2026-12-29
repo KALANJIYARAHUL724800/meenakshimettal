@@ -1,0 +1,138 @@
+
+.onsale-section {
+  padding: 55px 0;
+  background: #f7f2e9;
+}
+
+.onsale-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.sale-label {
+  color: #a8792e;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.onsale-heading h2 {
+  font-family: Georgia, serif;
+  color: #38251a;
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+.onsale-heading p {
+  color: #888;
+  font-size: 14px;
+}
+
+.onsale-card {
+  height: 100%;
+  background: white;
+  border: 1px solid #e6dccb;
+  text-align: center;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.onsale-card:hover {
+  border-color: #c99a45;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.onsale-image {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+  background: #eee6d9;
+}
+
+.onsale-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.onsale-card:hover img {
+  transform: scale(1.06);
+}
+
+.discount-badge {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  left: 10px;
+  background: #7d261d;
+  color: white;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.onsale-heart {
+  position: absolute;
+  z-index: 2;
+  right: 10px;
+  top: 10px;
+  border: none;
+  background: white;
+  color: #8b342b;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+}
+
+.onsale-details {
+  padding: 15px 3px;
+}
+
+.onsale-name {
+  display: block;
+  text-decoration: none;
+  color: #38251a;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  min-height: 40px;
+}
+
+.onsale-prices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.onsale-prices strong {
+  color: #7d261d;
+  font-size: 17px;
+}
+
+.onsale-prices del {
+  color: #999;
+  font-size: 12px;
+}
+
+.onsale-cart {
+  width: 100%;
+  background: #491b14;
+  color: #f5d58a;
+  border: 1px solid #c99a45;
+  padding: 11px 5px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.onsale-cart:hover {
+  background: #c99a45;
+  color: #090806;
+}
+
+@media (max-width: 576px) {
+  .onsale-image {
+    height: 190px;
+  }
+}

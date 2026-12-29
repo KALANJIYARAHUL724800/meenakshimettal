@@ -1,0 +1,55 @@
+
+.trust-section {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.trust-item {
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background: #fffdf9;
+  border-top: 1px solid #c99a45;
+  border-bottom: 1px solid #e5d8bd;
+}
+
+.trust-item:not(:last-child) {
+  border-right: 1px solid #e5d8bd;
+}
+
+.trust-icon {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border: 1px solid #c99a45;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #a8792e;
+}
+
+.trust-item h5 {
+  font-family: Georgia, serif;
+  color: #38251a;
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.trust-item p {
+  color: #777;
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .trust-item {
+    justify-content: flex-start;
+    border-right: none !important;
+    border-bottom: 1px solid #e5d8bd;
+  }
+}

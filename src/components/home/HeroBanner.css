@@ -1,0 +1,121 @@
+
+.hero-section {
+  width: 100%;
+  padding: 35px 3%;
+  background: #fff;
+}
+
+.hero-slider {
+  width: 100%;
+  height: clamp(280px, 29vw, 430px);
+  position: relative;
+  overflow: hidden;
+  border-top: 5px solid #b9954d;
+  border-bottom: 5px solid #b9954d;
+  background: #1a0c08;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  background-size: cover;
+  background-position: center;
+  transition: opacity .8s ease;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 5%;
+  background: linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.05));
+}
+
+.hero-content {
+  max-width: 650px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 68px);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #d9ae57;
+}
+
+.hero-content p {
+  color: #eee1ca;
+  font-size: 15px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 13px 25px;
+  background: linear-gradient(135deg, #e8cb86, #ad8138);
+  color: #3c1710;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 1px solid #c4a052;
+  background: rgba(55,13,14,.85);
+  color: #e5c16d;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.hero-prev { left: 18px; }
+.hero-next { right: 18px; }
+
+.hero-dots {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 9px;
+  z-index: 5;
+}
+
+.hero-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 1px solid #e5c16d;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hero-dots button.active {
+  background: #e5c16d;
+  width: 25px;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-section { padding: 18px 12px; }
+  .hero-slider { height: 320px; }
+  .hero-overlay { padding: 35px; }
+  .hero-content h1 { font-size: 35px; }
+}

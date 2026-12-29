@@ -1,0 +1,154 @@
+
+.new-products-section {
+  padding: 45px 0;
+  background: #fff;
+}
+
+.new-products-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.new-products-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #38251a;
+}
+
+.new-products-heading span {
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: #c99a45;
+  margin: 12px auto;
+}
+
+.new-products-heading p {
+  color: #888;
+  font-size: 14px;
+}
+
+.new-product-card {
+  height: 100%;
+  text-align: center;
+  border: 1px solid #e5ddce;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.new-product-card:hover {
+  border-color: #c99a45;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.new-product-image {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+  background: #f5f0e8;
+}
+
+.new-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.new-product-card:hover img {
+  transform: scale(1.05);
+}
+
+.new-badge {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  left: 10px;
+  background: #542018;
+  color: white;
+  font-size: 11px;
+  padding: 5px 10px;
+}
+
+.wishlist-btn {
+  position: absolute;
+  z-index: 3;
+  top: 10px;
+  right: 10px;
+  background: white;
+  color: #8b342b;
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+}
+
+.new-product-info {
+  padding: 15px 3px;
+}
+
+.product-name {
+  display: block;
+  color: #38251a;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  min-height: 42px;
+}
+
+.product-pricing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 12px 0;
+}
+
+.product-pricing strong {
+  color: #542018;
+  font-size: 17px;
+}
+
+.product-pricing del {
+  color: #999;
+  font-size: 12px;
+}
+
+.product-pricing span {
+  background: #f3ead6;
+  color: #79552d;
+  padding: 4px 6px;
+  font-size: 11px;
+}
+
+.add-cart-btn {
+  width: 100%;
+  padding: 11px 5px;
+  background: #491b14;
+  color: #f5d58a;
+  border: 1px solid #c99a45;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.add-cart-btn:hover {
+  background: #c99a45;
+  color: #090806;
+}
+
+@media (max-width: 576px) {
+  .new-product-image {
+    height: 190px;
+  }
+
+  .product-name {
+    font-size: 14px;
+  }
+
+  .product-pricing {
+    gap: 4px;
+  }
+}

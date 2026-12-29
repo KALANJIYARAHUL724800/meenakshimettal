@@ -1,0 +1,14 @@
+
+:root {
+  --primary-color: #8b4513;
+  --secondary-color: #d4a017;
+  --dark-color: #222222;
+  --light-color: #ffffff;
+  --background-color: #faf9f6;
+  --text-color: #333333;
+  --border-color: #e5e5e5;
+
+  --font-primary: Arial, sans-serif;
+
+  --container-width: 1320px;
+}

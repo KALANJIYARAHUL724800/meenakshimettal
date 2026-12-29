@@ -1,0 +1,56 @@
+
+.order-success-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #faf8f3;
+}
+
+.success-card {
+  max-width: 550px;
+  width: 100%;
+  padding: 50px 30px;
+  text-align: center;
+  background: white;
+  border: 1px solid #eee;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+}
+
+.success-icon {
+  font-size: 65px;
+  color: #c99a45;
+  margin-bottom: 20px;
+}
+
+.success-card h1 {
+  font-size: 38px;
+  color: #090806;
+}
+
+.success-card h2 {
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+.success-card p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.success-order-details {
+  background: #faf8f3;
+  padding: 15px;
+  margin: 25px 0;
+}
+
+.success-shop-btn {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  background: #c99a45;
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+}
